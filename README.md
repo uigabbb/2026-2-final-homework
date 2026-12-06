@@ -6,7 +6,6 @@
 **같은 언어(Python 3)·같은 프로세스·같은 입력**으로 돌려, 비교 횟수 · 실행 시간 ·
 추가 메모리 · 입력에 따른 변화 · 코드 길이를 잰다.
 
-- 보고서: [`report/REPORT.pdf`](report/REPORT.pdf) (원본 [`report/REPORT.md`](report/REPORT.md))
 - 구현: [`strsearch/algorithms.py`](strsearch/algorithms.py)
 - 실험 결과 원자료: [`results/*.csv`](results/)
 
@@ -94,7 +93,6 @@ tools/
 data/
   austen-emma.txt 실험에 쓴 실제 텍스트 (공개 도메인)
 results/          실험 원자료 CSV와 실행 로그
-report/           보고서(md, pdf)와 그림
 ```
 
 ## 입력 데이터
