@@ -7,7 +7,7 @@ date: "2026년 12월"
 
 | 항목 | 내용 |
 | --- | --- |
-| **GitHub 저장소** | **https://github.com/GITHUB-ID/string-search-compare** |
+| **GitHub 저장소** | **https://github.com/uigabbb/2026-2-final-homework** |
 | 실행 | `python3 -m strsearch.demo` (비교표) · `python3 -m unittest -v` (정확성) · `python3 -m strsearch.bench` (실험 전체, 약 6분) |
 | 환경 | Python 3.13.18 (표준 라이브러리만), Linux x86_64, 2 vCPU, 메모리 7 GB |
 | 원자료 | 저장소 `results/*.csv` — 이 보고서의 모든 숫자와 그래프는 이 파일에서 나왔다 |
