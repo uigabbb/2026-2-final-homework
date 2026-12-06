@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results/quick/
+report/*.aux
+report/*.log

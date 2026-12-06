@@ -1,0 +1,110 @@
+13:19:40 Python 3.13.18 · Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39 · reps=7 · 실험=growth,pattern,worst,novel,rk_modulus,memory,loc
+13:19:40 growth σ=2 n=1,000
+13:19:40 growth σ=2 n=10,000
+13:19:40 growth σ=2 n=100,000
+13:19:40 growth σ=2 n=1,000,000
+13:19:44 growth σ=2 n=10,000,000
+13:20:16 growth σ=4 n=1,000
+13:20:16 growth σ=4 n=10,000
+13:20:16 growth σ=4 n=100,000
+13:20:17 growth σ=4 n=1,000,000
+13:20:20 growth σ=4 n=10,000,000
+13:20:48 growth σ=26 n=1,000
+13:20:48 growth σ=26 n=10,000
+13:20:48 growth σ=26 n=100,000
+13:20:48 growth σ=26 n=1,000,000
+13:20:51 growth σ=26 n=10,000,000
+13:21:15 growth σ=256 n=1,000
+13:21:15 growth σ=256 n=10,000
+13:21:15 growth σ=256 n=100,000
+13:21:15 growth σ=256 n=1,000,000
+13:21:19 growth σ=256 n=10,000,000
+  -> results/growth.csv (100줄)
+13:21:48 pattern σ=2 m=4 present
+13:21:51 pattern σ=2 m=4 absent: 만들 수 없어 생략
+13:21:51 pattern σ=2 m=8 present
+13:21:55 pattern σ=2 m=8 absent: 만들 수 없어 생략
+13:21:55 pattern σ=2 m=16 present
+13:21:58 pattern σ=2 m=16 absent: 만들 수 없어 생략
+13:21:58 pattern σ=2 m=64 present
+13:22:01 pattern σ=2 m=64 absent
+13:22:04 pattern σ=2 m=256 present
+13:22:07 pattern σ=2 m=256 absent
+13:22:10 pattern σ=4 m=4 present
+13:22:12 pattern σ=4 m=4 absent: 만들 수 없어 생략
+13:22:12 pattern σ=4 m=8 present
+13:22:15 pattern σ=4 m=8 absent: 만들 수 없어 생략
+13:22:15 pattern σ=4 m=16 present
+13:22:18 pattern σ=4 m=16 absent
+13:22:21 pattern σ=4 m=64 present
+13:22:24 pattern σ=4 m=64 absent
+13:22:26 pattern σ=4 m=256 present
+13:22:29 pattern σ=4 m=256 absent
+13:22:32 pattern σ=26 m=4 present
+13:22:34 pattern σ=26 m=4 absent
+13:22:36 pattern σ=26 m=8 present
+13:22:38 pattern σ=26 m=8 absent
+13:22:41 pattern σ=26 m=16 present
+13:22:43 pattern σ=26 m=16 absent
+13:22:46 pattern σ=26 m=64 present
+13:22:48 pattern σ=26 m=64 absent
+13:22:50 pattern σ=26 m=256 present
+13:22:52 pattern σ=26 m=256 absent
+13:22:55 pattern σ=256 m=4 present
+13:22:57 pattern σ=256 m=4 absent
+13:23:00 pattern σ=256 m=8 present
+13:23:02 pattern σ=256 m=8 absent
+13:23:05 pattern σ=256 m=16 present
+13:23:08 pattern σ=256 m=16 absent
+13:23:11 pattern σ=256 m=64 present
+13:23:14 pattern σ=256 m=64 absent
+13:23:16 pattern σ=256 m=256 present
+13:23:19 pattern σ=256 m=256 absent
+  -> results/pattern.csv (175줄)
+13:23:22 worst a^n / a^(m-1)b n=1,000 m=16
+13:23:22 worst a^n / a^(m-1)b n=10,000 m=16
+13:23:22 worst a^n / a^(m-1)b n=100,000 m=16
+13:23:23 worst a^n / a^(m-1)b n=1,000,000 m=16
+13:23:31 worst a^n / a^(m-1)b n=100,000 m=4
+13:23:32 worst a^n / a^(m-1)b n=100,000 m=8
+13:23:33 worst a^n / a^(m-1)b n=100,000 m=16
+13:23:33 worst a^n / a^(m-1)b n=100,000 m=64
+13:23:36 worst a^n / a^(m-1)b n=100,000 m=256
+13:23:44 worst a^n / a^m n=1,000 m=16
+13:23:44 worst a^n / a^m n=10,000 m=16
+13:23:44 worst a^n / a^m n=100,000 m=16
+13:23:46 worst a^n / a^m n=1,000,000 m=16
+13:24:08 worst a^n / a^m n=100,000 m=4
+13:24:08 worst a^n / a^m n=100,000 m=8
+13:24:10 worst a^n / a^m n=100,000 m=16
+13:24:12 worst a^n / a^m n=100,000 m=64
+13:24:18 worst a^n / a^m n=100,000 m=256
+  -> results/worst.csv (90줄)
+13:24:43 novel m=4 present
+13:24:45 novel m=4 absent
+13:24:47 novel m=8 present
+13:24:49 novel m=8 absent
+13:24:51 novel m=16 present
+13:24:53 novel m=16 absent
+13:24:55 novel m=64 present
+13:24:58 novel m=64 absent
+13:25:00 novel m=256 present
+13:25:02 novel m=256 absent
+13:25:04 novel word 'Emma'
+13:25:06 novel word 'Harriet'
+13:25:07 novel word 'Mr. Knightley'
+13:25:10 novel word 'said she'
+  -> results/novel.csv (70줄)
+13:25:12 rk modulus q=97
+13:25:13 rk modulus q=10007
+13:25:14 rk modulus q=2147483647
+13:25:15 rk modulus q=2305843009213693951
+  -> results/rk_modulus.csv (4줄)
+13:25:18 memory m=4
+13:25:18 memory m=16
+13:25:19 memory m=64
+13:25:20 memory m=256
+13:25:21 memory m=1024
+  -> results/memory.csv (20줄)
+  -> results/loc.csv (4줄)
+13:25:21 끝

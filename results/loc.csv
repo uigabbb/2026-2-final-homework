@@ -1,0 +1,5 @@
+algo,functions,lines
+naive,1,10
+kmp,2,27
+boyer_moore,4,52
+rabin_karp,1,21
